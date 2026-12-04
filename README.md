@@ -9,10 +9,10 @@ I build enterprise ERP solutions, reporting systems and scalable web application
 **Backend:** C#, .NET Core / Web API, EF Core, Dapper  
 **Frontend:** Angular, TypeScript, JavaScript, Vue.js  
 **Database:**  MSSQL (T-SQL), PostgreSQL, SQLite <br>
-**Architecture**: Layered Architecture, Domain-Driven Design (DDD), Repository Pattern, Dependency Injection, SOLID, DRY, Clean Code
+**Architecture**: Layered Architecture, Domain-Driven Design (DDD), Repository Pattern, Dependency Injection, SOLID, DRY, Clean Code <br>
 **Deployment & Tools**: Docker, VPS deployment, IIS, Cloudflare Tunnels, Git, GitHub, Visual Studio, VS Code
-**Integrations**: ERP/HR data integration, reporting on ERP data, WhatsApp order flow
-**AI-Assisted Development**: Claude Code (extensive hands-on use in development workflow), Gemini, Canva AI
+<br>**Integrations**: ERP/HR data integration, reporting on ERP data, WhatsApp order flow
+<br>**AI-Assisted Development**: Claude Code (extensive hands-on use in development workflow), Gemini, Canva AI
 
 ## Featured Projects
 
