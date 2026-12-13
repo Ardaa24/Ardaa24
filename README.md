@@ -1,6 +1,6 @@
 # Arda Can Süren
 
-**Full-Stack Software Developer** · .NET & Angular
+**Full-Stack Software Developer** · *.NET & Angular*
 
 I build enterprise ERP solutions, reporting systems and scalable web applications. I focus on clean, maintainable code and apply **SOLID, Clean Code, CQRS and DDD** principles in my projects.
 
